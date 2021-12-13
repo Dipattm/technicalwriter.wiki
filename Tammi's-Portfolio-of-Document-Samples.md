@@ -14,4 +14,4 @@ Here is my documentation!
 
 ![This is a picture of nature](https://github.com/Dipattm/technicalwriter/blob/main/nature.jfif)
 
-[tammi.mcnair@caci.com ](mailtotammi.mcnair@caci.com )
+If you have any questions contact [tammi.mcnair@caci.com ](mailtotammi.mcnair@caci.com )
