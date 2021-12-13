@@ -9,3 +9,5 @@ Here is my documentation!
 | col1 text | col2 text | col3 text |
 
 ![This is a picture of nature](https://github.com/Dipattm/technicalwriter/blob/main/nature.jfif)
+
+[tammi.mcnair@caci.com ](mailtotammi.mcnair@caci.com )
