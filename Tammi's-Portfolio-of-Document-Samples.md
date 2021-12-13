@@ -8,9 +8,9 @@ Here is my documentation!
 
 | Table Heading 1 | Table Heading 2 | Table Heading 3 |
 --- | --- | --- |
-| col1 text | col2 text | col3 text |
-| col1 text | col2 text | col3 text |
-| col1 text | col2 text | col3 text |
+| Column 1 text | Column 2 text | Column 3 text |
+| text | text | text |
+| text | text | text |
 
 ![This is a picture of nature](https://github.com/Dipattm/technicalwriter/blob/main/nature.jfif)
 
