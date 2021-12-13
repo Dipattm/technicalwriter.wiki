@@ -1,3 +1,11 @@
 # Title of my Document
 ## Sub-title
 Here is my documentation!
+
+| col1 | col2 | col3 |
+--- | --- | --- |
+| col1 text | col2 text | col3 text |
+| col1 text | col2 text | col3 text |
+| col1 text | col2 text | col3 text |
+
+![This is a picture of nature](https://github.com/Dipattm/technicalwriter/blob/main/nature.jfif)
