@@ -6,7 +6,7 @@
 ## Sub-title
 Here is my documentation!
 
-| col1 | col2 | col3 |
+| Table Heading 1 | Table Heading 2 | Table Heading 3 |
 --- | --- | --- |
 | col1 text | col2 text | col3 text |
 | col1 text | col2 text | col3 text |
