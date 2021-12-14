@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Title 1](#Title-of-my-Document)
 2. [Sub-title](#my-topic-sub‐title)
+3. [Fenced Code Block](#Fenced-Code-Block)
 
 # Title of my Document
 ## Sub-title
@@ -15,3 +16,11 @@ Here is my documentation!
 ![This is a picture of nature](https://github.com/Dipattm/technicalwriter/blob/main/nature.jfif)
 
 If you have any questions contact [tammi.mcnair@caci.com ](mailtotammi.mcnair@caci.com )
+
+# Fenced Code Block
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
