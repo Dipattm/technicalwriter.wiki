@@ -2,6 +2,7 @@
 1. [Title 1](#Title-of-my-Document)
 2. [Sub-title](#my-topic-sub‐title)
 3. [Fenced Code Block](#Fenced-Code-Block)
+4. [Creating a Collapsed Section](#Creating-a-Collapsed-Section)
 
 # Title of my Document
 ## Sub-title
@@ -24,3 +25,17 @@ function test() {
   console.log("notice the blank line before this function?");
 }
 ```
+
+# Creating a Collapsed Section
+
+<details><summary>CLICK ME</summary>
+<p>
+
+#### We can hide anything, even code!
+
+    ```ruby
+      puts "Hello World"
+    ```
+
+</p>
+</details>
