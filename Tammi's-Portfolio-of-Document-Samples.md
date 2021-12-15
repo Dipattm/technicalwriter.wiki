@@ -5,6 +5,7 @@
 4. [Graphic Link](#Graphic-Link)
 3. [Fenced Code Block](#Fenced-Code-Block)
 4. [Creating a Collapsed Section](#Creating-a-Collapsed-Section)
+5. [Checklist](#Checklist)
 
 # Title of my Document
 ## Sub-title
@@ -55,6 +56,15 @@ function test() {
     ```ruby
       puts "Hello World"
     ```
-
 </p>
 </details>
+
+
+# Checklist
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
+
+
+
